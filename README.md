@@ -84,7 +84,7 @@ ChatGPT Plus 官方价格为每月20美元，采用按月订阅方式。
 
 不熟悉具体流程的用户，可以查看相关开通说明：
 
-https://cwx.aixufei.com
+https://cwxaichong.com/
 
 无论通过哪种方式开通，都建议优先使用自己的长期账号，不要在来源不明的共享账号中保存私人资料、工作文件和项目代码。
 
@@ -272,7 +272,7 @@ Business 的核心价值是团队空间、成员管理、权限控制和集中�
 
 如果还不能确定自己适合哪种套餐，也可以先查看不同开通方式和适用场景：
 
-https://cwx.aixufei.com
+https://cwxaichong.com/
 
 选择套餐时可以问自己一个问题：
 
@@ -430,7 +430,7 @@ Business 更适合有团队成员管理、统一账单和独立工作空间需�
 
 需要了解相关开通流程时，可以参考：
 
-https://cwx.aixufei.com
+https://cwxaichong.com/
 
 选择 ChatGPT 套餐的重点不是价格越高越好，而是套餐能否真正解决自己的问题。
 
